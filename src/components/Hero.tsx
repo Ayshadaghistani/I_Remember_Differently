@@ -59,7 +59,7 @@ export function Hero({ onFollow }: { onFollow: () => void }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.4, delay: 0.2, ease }}
         >
-          An interactive documentary about love and memory
+          An interactive story about love and memory
         </motion.p>
         <motion.h1
           id="hero-title"
