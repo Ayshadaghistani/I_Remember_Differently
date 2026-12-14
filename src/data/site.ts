@@ -9,7 +9,7 @@ export const site = {
   finalMessage:
     'Perhaps love is not about remembering everything the same way. Perhaps it is about choosing to remain connected, despite remembering differently.',
   about:
-    'I Remember Differently is an interactive audiovisual storytelling project exploring love, memory, fate and human connection across generations. Through two perspectives on the same relationship, the project invites audiences to reflect on whether love is something we discover or something we continuously create.',
+    'I Remember Differently is an interactive storytelling website exploring love, memory, fate and human connection across generations. Through two perspectives on the same relationship, the project invites audiences to reflect on whether love is something we discover or something we continuously create.',
   creators: ['Aysha Daghistani', 'Dilyara Gendzheva', 'Giulia Iglesias', 'Leyla Karamehmet'],
   institution: 'IE University — Communication and Digital Media',
 
