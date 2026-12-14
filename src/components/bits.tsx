@@ -22,17 +22,7 @@ export function AudioButton({ src, name, dark = false }: { src?: string; name: s
 
   const base = `inline-flex items-center gap-2 font-sans text-[12px] ${dark ? 'text-ivory/70' : 'text-ink/60'}`;
 
-  if (!src) {
-    return (
-      <span className={base} title="Original recording to be added">
-        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
-          <circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" strokeDasharray="2 2" />
-          <path d="M6.5 5.5 L10.5 8 L6.5 10.5Z" fill="currentColor" opacity="0.5" />
-        </svg>
-        {name}&rsquo;s voice — recording to come
-      </span>
-    );
-  }
+  if (!src) return null;
 
   const toggle = async () => {
     if (!ref.current) {
